@@ -1,0 +1,23 @@
+# easy-yapi
+- [yapi](https://github.com/YMFE/yapi)定制版[easy-api](https://github.com/tangcent/easy-api)
+
+- 在[easy-api](https://github.com/tangcent/easy-api)的基础上增加对yapi的支持
+
+- 如果你对easy-api有兴趣或者希望支持其他第三方API管理平台,那么这也是一个很好的例子，通过对比[easy-api](https://github.com/tangcent/easy-api)与[easy-yapi](https://github.com/tangcent/easy-aypi)的差异，可以了解到如何在
+  [easy-api](https://github.com/tangcent/easy-api)的基础上开发，使其得以支持第三方API管理平台
+
+# yapi相关参数配置
+
+- 在导出过程中如果需要yapi相关参数，将会以弹窗的方式提供输入
+- 也可以在<kbd>Preferences(Settings)</kbd> > <kbd>Other Settings</kbd> > <kbd>EasyApi</kbd> 中手动配置
+- 需要提供的参数有
+  - server 即部署的yapi地址，如:http://127.0.0.1:3000/
+  - tokens 即yapi项目中用于请求项目openapi的私有token，获取方式为 项目->设置->token 配置 -> 工具标识
+
+# 个性化配置
+- 因为现在插件众多，快捷键被占用的情况时有发生，另则开发者们习惯的快捷键方式各不相同，故而easy-yapi暂不提供默认快捷键，
+如需快捷键，可自行在IDE中设置.
+
+- [支持额外配置](https://github.com/tangcent/easy-yapi/wiki/%E6%94%AF%E6%8C%81%E9%A2%9D%E5%A4%96%E9%85%8D%E7%BD%AE)
+
+- [简单的配置demo](https://github.com/tangcent/easy-yapi/wiki/%E9%85%8D%E7%BD%AEdemo)
