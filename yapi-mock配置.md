@@ -1,6 +1,6 @@
 可使用两种配置文件
 - [.yapi.config]仅对导出到yapi有效
-- [.easy.api.config](推荐)对所有API导出操作有效
+- [.easy.api.config]\(推荐)对所有API导出操作有效
 
 # yapi配置
 

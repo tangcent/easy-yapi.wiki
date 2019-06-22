@@ -20,4 +20,6 @@
 
 - [支持额外配置](https://github.com/tangcent/easy-yapi/wiki/%E6%94%AF%E6%8C%81%E9%A2%9D%E5%A4%96%E9%85%8D%E7%BD%AE)
 
+- [yapi mock配置](https://github.com/tangcent/easy-yapi/wiki/yapi-mock%E9%85%8D%E7%BD%AE)
+
 - [简单的配置demo](https://github.com/tangcent/easy-yapi/wiki/%E9%85%8D%E7%BD%AEdemo)
