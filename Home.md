@@ -19,10 +19,12 @@
 - 因为现在插件众多，快捷键被占用的情况时有发生，另则开发者们习惯的快捷键方式各不相同，故而easy-yapi基本上不设置默认快捷键，
 如需快捷键，可自行在IDE中设置.
 
-- [支持额外配置](https://github.com/tangcent/easy-yapi/wiki/%E6%94%AF%E6%8C%81%E9%A2%9D%E5%A4%96%E9%85%8D%E7%BD%AE)
+- [支持额外配置](https://github.com/tangcent/easy-yapi/wiki/1.-%E6%94%AF%E6%8C%81%E9%A2%9D%E5%A4%96%E9%85%8D%E7%BD%AE)
 
-- [支持的配置规则](https://github.com/tangcent/easy-yapi/wiki/%E6%94%AF%E6%8C%81%E7%9A%84%E9%85%8D%E7%BD%AE%E8%A7%84%E5%88%99)
+- [支持的配置规则](https://github.com/tangcent/easy-yapi/wiki/2.-%E6%94%AF%E6%8C%81%E7%9A%84%E9%85%8D%E7%BD%AE%E8%A7%84%E5%88%99)
 
-- [yapi mock配置](https://github.com/tangcent/easy-yapi/wiki/yapi-mock%E9%85%8D%E7%BD%AE)
+- [yapi mock配置](https://github.com/tangcent/easy-yapi/wiki/3.-yapi-mock%E9%85%8D%E7%BD%AE)
 
-- [简单的配置demo](https://github.com/tangcent/easy-yapi/wiki/%E9%85%8D%E7%BD%AEdemo)
+- [简单的配置demo](https://github.com/tangcent/easy-yapi/wiki/4.-%E9%85%8D%E7%BD%AEdemo)
+
+- [本地groovy扩展](https://github.com/tangcent/easy-yapi/wiki/5.-%E6%94%AF%E6%8C%81%E6%9C%AC%E5%9C%B0groovy%E6%89%A9%E5%B1%95)
